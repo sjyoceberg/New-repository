@@ -5,13 +5,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>历史重大自然灾害</title>
-<link rel="stylesheet" href="../css/sjz.css">
+    <link rel="stylesheet" href="../map/vendor/leaflet.css">
+    <link rel="stylesheet" href="../css/sjz.css">
 </head>
 
 <body>
+<div id="map">
+    <div id="map-resize"></div>
+</div>
+<div id="notic"></div>
 <div id="return-main"><a href="main_website\html\main_web.html">回到主页</a></div>
 <div id="thingtime">
-    <div id="thingtime-title"><span>灾害事件轴</span><div id="button">列表</div></div>
+    <div id="thingtime-title"><span>灾害事件轴</span>
+        <div id="button">列表</div>
+    </div>
     <div id="thingtime-content">
         <ul></ul>
         <div class="knob-view" id="knob-view">
@@ -124,7 +131,7 @@
                     万余人。宁南县专业打火队在集结途中遇风向突变示警失联，最终 19 人牺牲。省政府调查认定，起火系特定风力下电力线路引流线放电引燃杂草所致。
             </div>
         </div>
-        <div class="item" data-text="郑州7·20特大暴雨" data-site="2021.07 暴  雨">
+        <div class="item" data-text="郑州7.20特大暴雨" data-site="2021.07 暴  雨">
             <div class="content">
                 <img src="../photo/11-zhengzhou-1.jpg" alt="" class="img">
                 <h2 class="content-title">2021</h2>
@@ -164,7 +171,7 @@
                 </p>
             </div>
         </div>
-        <div class="item" data-text="郴州、衡阳暴雨洪涝与&#10;地质灾害" data-site="2024.09 台  风">
+        <div class="item" data-text="郴州衡阳暴雨洪涝与地质灾害" data-site="2024.09 台  风">
             <div class="content">
                 <img src="../photo/r02-hunan-1.png" alt="" class="img">
                 <h2 class="content-title">2024</h2>
@@ -235,7 +242,6 @@
         </div>
     </div>
 </div>
-    <script src="../js/sjz.js"></script>
 </body>
-
-</html>
+<script src="../map/vendor/leaflet.js"></script>
+<script src="../js/sjz.js"></script>
